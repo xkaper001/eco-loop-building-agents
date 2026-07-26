@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Raw EnergyPlus run output (large, regenerable). The analysis artefacts in
+# results/ are deliverables and ARE tracked -- see the negations below.
+results/eplus_*/
+*.eso
+*.sql
+*.mtr
+*.audit
+*.bnd
+*.rdd
+*.mdd
+*.shd
+*.dxf
+*.svg
+*.mtd
+*.eio
+*.end
